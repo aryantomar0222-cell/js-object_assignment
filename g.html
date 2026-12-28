@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let personalDetails = {
+            name: "Rahul",
+            age: 24,
+            mobile: "9876543210"
+        };
+
+        let addressDetails = {
+            city: "Muzaffarnagar",
+            state: "Uttar Pradesh",
+            pincode: 251001
+        };
+
+        let customer = Object.assign({}, personalDetails, addressDetails);
+        console.log(customer);
+
+        customer.email = "rahul@gmail.com";
+
+        console.log("After Adding Email:");
+        console.log(customer);
+
+        let customerCopy = { ...customer };
+
+        customerCopy.city = "Meerut";
+
+        console.log("Original Customer:");
+        console.log(customer);
+
+        console.log("Copied Customer:");
+        console.log(customerCopy);
+    </script>
+</body>
+
+</html>

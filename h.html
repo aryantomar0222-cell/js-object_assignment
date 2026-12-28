@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let item = {
+            name: "Keyboard",
+            price: 800,
+            quantity: 3,
+            discount: 10,
+
+            calculateTotal: function () {
+                return this.price * this.quantity;
+            },
+            calculateDiscount: function () {
+                return this.calculateTotal() * this.discount / 100;
+            },
+            finalAmount: function () {
+                return this.calculateTotal() - this.calculateDiscount();
+            }};
+            console.log("=SHOPPING BILL ==");
+
+            console.log("Product Name:", item.name);
+            console.log("Price:", item.price);
+            console.log("Quantity:", item.quantity);
+
+            console.log("-");
+
+            console.log("Total Amount:", item.calculateTotal());
+
+            console.log("Discount:", item.discount + "%");
+
+            console.log("Discount Amount:", item.calculateDiscount());
+
+            console.log("-");
+
+            console.log("Final Amount:", item.finalAmount());
+
+            
+        
+
+    </script>
+</body>
+
+</html>

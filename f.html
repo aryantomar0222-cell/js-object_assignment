@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let student = {
+            name: "Aman",
+            rollNo: 101,
+
+            marks: {
+                english: 75,
+                mathematics: 85,
+                computer: 95,
+                science: 80,
+                hindi: 65
+            }
+        };
+        console.log(student.marks.english);
+        console.log(student.marks.mathematics);
+        console.log(student.marks.computer);
+        console.log(student.marks.science);
+        console.log(student.marks.hindi);
+
+        let total = Object.values(student.marks).reduce((sum, mark) => sum + mark, 0);
+
+        console.log("Total Marks:", total);
+
+        let percentage = total / 5;
+
+        console.log("Percentage:", percentage + "%");
+
+        let highest = Math.max(...Object.values(student.marks));
+
+        console.log("Highest Marks:", highest);
+
+        let lowest = Math.min(...Object.values(student.marks));
+
+        console.log("Lowest Marks:", lowest);
+
+        console.log("Complete Marksheet:");
+        console.log(student);
+    </script>
+</body>
+
+</html>

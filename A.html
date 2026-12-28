@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            display: flex;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        .container {
+            width: 30%;
+            height: 400px;
+            box-shadow: 2px 2px 2px 2px black;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <input type="text" placeholder="Enter Name" id="Name">
+        <input type="text" placeholder="Enter RollNo" id="RollNo">
+        <input type="text" placeholder="Age" id="Age">
+        <input type="text" placeholder="Course" id="Course">
+        <input type="text" placeholder="Mobile" id="Mobile">
+        <input type="text" placeholder="City" id="City">
+        
+        <button onclick="addData()">Click Me</button>
+            
+    </div>
+
+    <script>
+        function addData() {
+            const student = {
+                Name: document.getElementById("Name").value,
+                RollNo: document.getElementById("RollNo").value,
+                Age: document.getElementById("Age").value,
+                Course: document.getElementById("Course").value,
+                Mobile: document.getElementById("Mobile").value,
+                City: document.getElementById("City").value,
+
+            }
+            console.log(Object.entries(student));
+        }
+    </script>
+</body>
+
+</html>

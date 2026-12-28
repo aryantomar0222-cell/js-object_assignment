@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let mobile = {
+            brand: "Samsung",
+            model: "Galaxy S25",
+            price: 75000,
+            ram: "12GB",
+            storage: "256GB"
+        };
+
+        console.log("Property Names:");
+        console.log(Object.keys(mobile));
+
+        console.log("Property Values:");
+        console.log(Object.values(mobile));
+
+        console.log("Key-Value Pairs:");
+        console.log(Object.entries(mobile));
+
+        console.log("Total Properties:");
+        console.log(Object.keys(mobile).length);
+
+        console.log("Price Exists:", Object.hasOwn(mobile, "price"));
+
+        console.log("Battery Exists:", Object.hasOwn(mobile, "battery"));
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let product = {
+            id:101,
+            name:"laptop",
+            price:45000,
+            stock:10
+        };
+
+        console.log(product);
+        product["brand"]="hp"
+        product["price"]=42000;
+        product["stock"]= product["stock"]+5;
+        product["Inventoryvalue"]= product["price"]*product["stock"];
+        delete product["id"]
+
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            /* align-content: center; */
+            justify-content: center;
+            flex-direction: column;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <label for="">id</label>
+        <input type="number" id="employeeid">
+        <br>
+
+        <label for="">name</label>
+        <input type="text" id="name"> <br>
+
+        <label for="">Designation</label>
+        <input type="text" id="Designation">
+        <input type="text" id="Desi">
+        <input type="button" id="btn" value="update" onclick="updatedesi()"> <br>
+        <br>
+
+        <label for="">Basic salary</label>
+        <input type="number" id="Basicsalary"> <br>
+
+        <label for="">HRA</label>
+        <input type="number" id="hra"> <br>
+
+        <label for="">Bonus</label>
+        <input type="text" id="Bonus">
+        <br>
+
+        <label for="">Totalsalary</label>
+        <input type="number" id="Totalsalary">
+
+        <br>
+
+        <input type="button" id="text" onclick="checkvalue()" value="click Here"></input>
+    </div>
+    <script>
+
+           let employee 
+        function checkvalue() {
+
+               employee = {
+                Id: document.getElementById('employeeid').value,
+                Name: document.getElementById('name').value,
+                Designation: document.getElementById('Designation').value,
+
+                Basicsalary: document.getElementById('Basicsalary').value,
+                HRA: document.getElementById('hra').value,
+                Bonus: document.getElementById('Bonus').value,
+
+            }
+
+          
+            const Totalsalary = parseInt(employee.Basicsalary) + parseInt(employee.HRA) + parseInt(employee.Bonus);
+            console.log(Totalsalary);
+
+            document.getElementById('Totalsalary').value = Totalsalary;
+            employee["totalsalary"] = Totalsalary;
+            console.log(employee);
+
+            document.getElementById(Designation);
+            
+        }
+        function updatedesi() {
+            const desi = document.getElementById("Desi").value;
+            console.log(desi);
+            employee.Designation = desi;
+
+            console.log(employee);
+
+
+        }
+
+
+    </script>
+
+
+
+</body>
+
+</html>

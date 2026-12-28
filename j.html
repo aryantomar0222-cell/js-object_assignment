@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let user = {
+            username: "admin",
+            email: "admin@example.com",
+            role: "Administrator",
+            status: "Active"
+        };
+        let user1 = { ...user };
+        let user2 = { ...user };
+        let user3 = { ...user };
+
+        Object.freeze(user1);
+        Object.seal(user2);
+    </script>
+</body>
+
+</html>
